@@ -4,7 +4,7 @@ Tarefas realizadas:
 -Clonar rep na VM.
 
 Tarefas por realizar:
--deploy_ghost.yaml.
+deploy_ghost.yaml.
 -undeploy_ghost.yaml.
 -finalizar inventory/gcp.yaml.
 --Pasta Roles:
