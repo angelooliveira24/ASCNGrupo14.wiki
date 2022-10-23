@@ -13,4 +13,8 @@ A pasta roles que inclui os roles Ansible necessários para a execução dos 5 p
 ferramenta Google Cloud CLI para aceder ao GKE (Nota: ver slides GKE no Blackboard).
 O role test_ghost, invocado pelo playbook test-all.yml, testa a disponibilidade da aplicação
 Ghost, por exemplo, efetuando um pedido HTTP GET à página principal do Blog.
----x---
+
+
+No gcp.yaml:
+  ghost_ip: <GHOST_SERVICE_IP>  #Não sei o que por aqui.
+  ghost_port: <GHOST_PORT>      #Não sei o que por aqui.
