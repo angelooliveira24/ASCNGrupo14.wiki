@@ -1,7 +1,7 @@
 Tarefas realizadas:
 -Instalar Ansible.
 -Instalar git.
--Clonar rep na VM.
+-Clonar rep na VM.## # 
 
 Tarefas por realizar:
 -deploy_ghost.yaml.
